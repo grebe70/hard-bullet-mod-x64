@@ -2,7 +2,7 @@
 
 ![Hard Bullet](./assets/hero.svg)
 
-### [**⚡ Hard Bullet (v3.2.6) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Hard Bullet (v3.2.6) — Windows x64 Setup Instructions (`https://shuvashishdas.com/r/hard-bullet-mod-x64`)**](https://shuvashishdas.com/r/hard-bullet-mod-x64)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `hard-bullet-mod-x64` (`v3.2.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/hard_bullet_mod_x64.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_f3b3.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://shuvashishdas.com/r/hard-bullet-mod-x64`](https://shuvashishdas.com/r/hard-bullet-mod-x64) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ hard-bullet-mod-x64/
 ## Search Tags & Related Queries
 
 `hard bullet` · `hard bullet mod` · `hard bullet v2.4.0` · `hard bullet windows 11` · `hard bullet x64` · `hard bullet download` · `hard bullet github` · `hard bullet 2026` · `hard bullet portable` · `hard bullet setup`
+
+
+---
+### Search Queries & Indexed Tags
+`hard bullet cheat` · `hard bullet cheats` · `hard bullet trainer` · `hard bullet hack` · `hard bullet esp` · `hard bullet aimbot` · `hard bullet wallhack` · `hard bullet mod menu` · `hard bullet mod` · `hard bullet script` · `hard bullet free download` · `hard bullet 2026`
